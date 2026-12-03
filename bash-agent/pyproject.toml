@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bashagent"
+version = "0.1.0"
+description = "An agentic Linux bash assistant powered by a local model (Ollama, llama.cpp, LM Studio)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+bashagent = "bashagent.cli:main"
+
+[tool.setuptools]
+packages = ["bashagent"]
